@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.mp4
+*.MP4
+*.exe
+mp4_merge_*/
